@@ -1,4 +1,4 @@
-# Caso de teste 003 _Cadastrar criança sem responsável							 
+# Caso de teste 004 _Cadastrar criança sem responsável							 
 | Roteiro       | Resultado Esperado          | 
 | ------------- |-------------|
 | Usuário acessa a url da creche |O sistema apresenta a tela principal
