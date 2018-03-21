@@ -1,6 +1,7 @@
 # Caso de teste 003 _Cadastrar criança							 
 | Roteiro       | Resultado Esperado          | 
 | ------------- |-------------|
-| Usuário acessa a url do o Jrnal Zeitgeist: www.jornalzeitgeist.com.br |O sistema apresenta a tela principal
+| Usuário acessa a url da creche |O sistema apresenta a tela principal
 |O usuário faz login no sistema	|O sistema reconhece o usuário
-|Acionado a função logout na tela superior|	Retornado a tela de Login
+|O usuário vai em cadastrar criança|Aberto página de cadastro de criança
+|O usuário preenche todos os dados da criança|Criança cadastrado com sucesso
