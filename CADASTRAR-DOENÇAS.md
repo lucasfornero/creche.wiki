@@ -15,7 +15,7 @@ Como admin eu desejo cadastrar doenças para registro das crianças
 | QUANDO:    |Administrador cadastrar uma nova criança, sem informar doenças.|
 | ENTÃO:      |Deve registrar as informações para futuras consultas.|
 
-## Cenário 2 - Editar Criança com Doenças
+## Cenário 3 - Editar Criança com Doenças
 | INFORMAÇÃO |   RESULTADO ESPERADO |
 |------------|-----------------------|
 | DADO QUE:  |O usuário esteja autenticado.|
@@ -23,7 +23,7 @@ Como admin eu desejo cadastrar doenças para registro das crianças
 | QUANDO:    |Administrador pesquisar uma criança, pelo nome.|
 | ENTÃO:      |Deve editar crianças cadastrada.|
 
-## Cenário 3 - Excluir criança com doenças
+## Cenário 4 - Excluir criança com doenças
 | INFORMAÇÃO |   RESULTADO ESPERADO |
 |------------|-----------------------|
 | DADO QUE:  |O usuário esteja autenticado.|
