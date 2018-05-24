@@ -1,5 +1,5 @@
 Como admin eu desejo cadastrar doenças para registro das crianças
-## Cenário 1 - Cadastrar Donças
+## Cenário 1 - Cadastrar Criança com Doenças
 | INFORMAÇÃO |   RESULTADO ESPERADO |
 |------------|-----------------------|
 | DADO QUE:  |O usuário esteja autenticado.|
