@@ -13,7 +13,7 @@ Como admin eu desejo cadastrar doenças para registro das crianças
 | DADO QUE:  |O usuário esteja autenticado.|
 | E:          |Exista a criança cadastrada no sistema.|
 | QUANDO:    |Administrador pesquisar uma criança, pelo nome.|
-| ENTÃO:      |Deve registrar as informações para futuras consultas.|
+| ENTÃO:      |Deve editar crianças cadastrada.|
 
 ## Cenário 3 - Excluir criança com doenças
 | INFORMAÇÃO |   RESULTADO ESPERADO |
@@ -21,4 +21,4 @@ Como admin eu desejo cadastrar doenças para registro das crianças
 | DADO QUE:  |O usuário esteja autenticado.|
 | E:          |Exista a criança cadastrada no sistema.|
 | QUANDO:    |Administrador excluir uma criança, pelo nome.|
-| ENTÃO:      |Deve excluir os registro da criança junto com pais e endereço.|
+| ENTÃO:      |Deve excluir os registros da criança|
